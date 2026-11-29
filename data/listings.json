@@ -1,0 +1,495 @@
+{
+  "updated": "2026-11-29",
+  "pricingReviewed": "November 2026",
+  "categories": [
+    "Business & LLC Setup",
+    "Coaching & Community",
+    "Digital Products & Shops",
+    "AI & Automation",
+    "Content & Growth",
+    "Money & Cashflow"
+  ],
+  "listings": [
+    {
+      "id": "gohighlevel",
+      "name": "GoHighLevel",
+      "category": "AI & Automation",
+      "description": "All-in-one CRM, funnels, websites, calendars, and missed-call text-back so coaches and local-service businesses can follow up automatically.",
+      "pricingTier": "Paid",
+      "pricingNote": "Starter is $97/mo or $970/year (up to 3 sub-accounts). Unlimited is $297/mo or $2,970/year. Agency Pro is $497/mo or $4,970/year. SMS, calling, email, and AI usage are billed separately. 14-day trial.",
+      "bestFor": "Agencies, coaches, and local businesses who want CRM + automations in one place",
+      "officialUrl": "https://www.gohighlevel.com/",
+      "affiliateKey": "gohighlevel",
+      "featured": true,
+      "tags": [
+        "CRM",
+        "funnels",
+        "missed-call",
+        "SMS",
+        "agencies"
+      ]
+    },
+    {
+      "id": "skool",
+      "name": "Skool",
+      "category": "Coaching & Community",
+      "description": "A simple community-plus-courses platform for building a paid group, posting lessons, and hosting live calls without a messy tech stack.",
+      "pricingTier": "Paid",
+      "pricingNote": "Hobby is $9/mo with a higher transaction fee. Pro is $99/mo with a lower 2.9% transaction fee. Confirm current fees on Skool's pricing page.",
+      "bestFor": "Coaches and community builders who want one place for members, courses, and calls",
+      "officialUrl": "https://www.skool.com/",
+      "affiliateKey": "skool",
+      "featured": true,
+      "tags": [
+        "community",
+        "courses",
+        "membership"
+      ]
+    },
+    {
+      "id": "beehiiv",
+      "name": "beehiiv",
+      "category": "Content & Growth",
+      "description": "A newsletter platform built for growth, with a free plan, unlimited email sends, a website, and monetization tools as you scale.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0 (up to 2,500 subscribers, unlimited sends). Lite starts at $49/mo billed annually ($59 monthly) for up to 1,000 subscribers; Pro starts at $95/mo billed annually ($109 monthly). Prices rise with list size.",
+      "bestFor": "Writers and brands launching a money or mindset newsletter they can monetize later",
+      "officialUrl": "https://www.beehiiv.com/",
+      "affiliateKey": "beehiiv",
+      "featured": true,
+      "tags": [
+        "newsletter",
+        "email",
+        "publishing"
+      ]
+    },
+    {
+      "id": "northwest",
+      "name": "Northwest Registered Agent",
+      "category": "Business & LLC Setup",
+      "description": "Privacy-forward LLC formation and registered-agent service, with a street address they can use on public filings and year-one agent service included.",
+      "pricingTier": "Paid",
+      "pricingNote": "Northwest LLC formation is $39 plus your state filing fee. Year one of registered-agent service is included; renewals are typically $125/year. Always confirm current prices and state fees before you file.",
+      "bestFor": "Side-hustlers who want a straightforward, privacy-minded formation service",
+      "officialUrl": "https://www.northwestregisteredagent.com/llc",
+      "affiliateKey": "northwest",
+      "featured": true,
+      "tags": [
+        "LLC",
+        "registered agent",
+        "formation"
+      ]
+    },
+    {
+      "id": "stretch-money-tools",
+      "name": "Stretch the Money Tools",
+      "category": "Money & Cashflow",
+      "description": "Free BNPL payoff planner and 50-state LLC cost calculator so you can see stacked Klarna, Afterpay, or Affirm bills and estimate formation costs before you file.",
+      "pricingTier": "Free",
+      "pricingNote": "Free to use. No account required.",
+      "bestFor": "Anyone comparing DIY state filing vs. a formation service, or untangling buy-now-pay-later plans",
+      "officialUrl": "https://donneshia42.github.io/stretch-money-tools/",
+      "affiliateKey": "",
+      "featured": true,
+      "tags": [
+        "calculator",
+        "BNPL",
+        "LLC costs",
+        "free tools"
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "Content & Growth",
+      "description": "Browser-based design tool for social posts, workbooks, presentations, and product mockups, with a generous free plan and a Pro upgrade for the brand kit and premium stock.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0. Canva Pro is $18/mo or $144/year for one person. Canva Business is $25/mo or $250/year per person. Confirm current prices on Canva's pricing page.",
+      "bestFor": "Creators and coaches who need polished graphics without a design degree",
+      "officialUrl": "https://www.canva.com/",
+      "affiliateKey": "canva",
+      "featured": true,
+      "tags": [
+        "design",
+        "templates",
+        "social graphics"
+      ]
+    },
+    {
+      "id": "zenbusiness",
+      "name": "ZenBusiness",
+      "category": "Business & LLC Setup",
+      "description": "Guided LLC and corporation formation with a $0 Starter package (plus state fees) and optional compliance, tax, and registered-agent add-ons as you grow.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Starter formation is $0 plus your state filing fee. Registered agent is an add-on (commonly advertised around $199/year; occasional first-year promotions appear). Pro and Premium are higher yearly plans. Watch for pre-checked add-ons at checkout.",
+      "bestFor": "Beginners who want a $0 formation package and room to add compliance help later",
+      "officialUrl": "https://www.zenbusiness.com/llc/",
+      "affiliateKey": "zenbusiness",
+      "featured": false,
+      "tags": [
+        "LLC",
+        "formation",
+        "compliance"
+      ]
+    },
+    {
+      "id": "legalzoom",
+      "name": "LegalZoom",
+      "category": "Business & LLC Setup",
+      "description": "Well-known legal marketplace for LLC formation, trademarks, and attorney access, with a Basic formation package that starts at $0 plus state fees.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Basic LLC formation is $0 plus your state filing fee. Registered agent is an add-on (often around $249/year). Higher packages may start a monthly attorney or advisor plan after a trial \u2014 read the checkout fine print.",
+      "bestFor": "People who want a familiar brand and optional attorney access alongside formation",
+      "officialUrl": "https://www.legalzoom.com/business/business-formation/llc-overview.html",
+      "affiliateKey": "legalzoom",
+      "featured": false,
+      "tags": [
+        "LLC",
+        "legal",
+        "formation"
+      ]
+    },
+    {
+      "id": "irs-ein",
+      "name": "IRS EIN (Employer Identification Number)",
+      "category": "Business & LLC Setup",
+      "description": "The official, always-free way to get a federal tax ID for your LLC or sole proprietorship, directly from the IRS \u2014 no third-party fee required.",
+      "pricingTier": "Free",
+      "pricingNote": "Free on IRS.gov. Be wary of look-alike sites that charge for the same form.",
+      "bestFor": "Anyone who just formed (or is about to form) a business and needs a tax ID",
+      "officialUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+      "affiliateKey": "irsEin",
+      "featured": false,
+      "tags": [
+        "EIN",
+        "taxes",
+        "IRS",
+        "free"
+      ]
+    },
+    {
+      "id": "manychat",
+      "name": "Manychat",
+      "category": "AI & Automation",
+      "description": "Comment-to-DM and inbox automation for Instagram, TikTok, Messenger, and more, so a keyword comment can open a sales conversation automatically.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0 (no credit card) with up to 25 active contacts per month and limited automations. Paid plans start at Essential, $14/mo billed annually or $17/mo monthly. Pro starts at $29/mo billed annually or $39 monthly. 14-day trial on paid plans.",
+      "bestFor": "Creators who want Instagram or TikTok comments to turn into automatic DMs",
+      "officialUrl": "https://manychat.com/",
+      "affiliateKey": "manychat",
+      "featured": false,
+      "tags": [
+        "Instagram",
+        "DMs",
+        "automation",
+        "TikTok"
+      ]
+    },
+    {
+      "id": "calendly",
+      "name": "Calendly",
+      "category": "Coaching & Community",
+      "description": "A clean booking page that syncs with your calendar so clients can book coaching calls, consults, or discovery sessions without the back-and-forth.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0 (one event type, one calendar). Standard is $10/seat/mo billed annually or $12 monthly. Teams is $16/seat/mo billed annually or $20 monthly.",
+      "bestFor": "Coaches and consultants who need a simple, professional booking link",
+      "officialUrl": "https://calendly.com/",
+      "affiliateKey": "calendly",
+      "featured": false,
+      "tags": [
+        "scheduling",
+        "booking",
+        "coaching calls"
+      ]
+    },
+    {
+      "id": "beacons",
+      "name": "Beacons",
+      "category": "Digital Products & Shops",
+      "description": "A link-in-bio storefront for selling digital products, bookings, and email signups from one mobile-friendly page \u2014 already a natural fit if you have a Beacons shop.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0 with a 9% seller fee. Creator is $10/mo or $100/year (9% seller fee). Creator Plus is $30/mo or $300/year and Creator Max is $100/mo or $1,000/year, both with 0% seller fees. Payment-processor fees still apply.",
+      "bestFor": "Creators who want one link that sells products, collects emails, and books calls",
+      "officialUrl": "https://beacons.ai/",
+      "affiliateKey": "beacons",
+      "featured": false,
+      "tags": [
+        "link in bio",
+        "digital products",
+        "storefront"
+      ]
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "category": "Digital Products & Shops",
+      "description": "A marketplace with built-in buyer search, well suited to digital downloads like planners, workbooks, printables, and coaching templates.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free to open a shop. Etsy charges $0.20 USD to publish or renew a listing (listings last four months) plus a 6.5% transaction fee on the item price, shipping, and gift wrap, plus payment-processing fees. Confirm current fees in Etsy's Fees & Payments Policy.",
+      "bestFor": "Sellers of printables, planners, and digital templates who want walk-in marketplace traffic",
+      "officialUrl": "https://www.etsy.com/sell",
+      "affiliateKey": "etsy",
+      "featured": false,
+      "tags": [
+        "marketplace",
+        "printables",
+        "digital downloads"
+      ]
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "category": "Digital Products & Shops",
+      "description": "A straightforward checkout for selling digital products, memberships, and courses directly to your audience with no monthly platform fee.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free to start \u2014 no monthly fee. Gumroad takes 10% + $0.50 per direct sale (plus card processing) and a flat 30% (including processing) on sales found through Gumroad Discover. Gumroad also handles sales-tax collection as merchant of record.",
+      "bestFor": "Creators selling directly to an existing audience without a monthly software bill",
+      "officialUrl": "https://gumroad.com/",
+      "affiliateKey": "gumroad",
+      "featured": false,
+      "tags": [
+        "digital products",
+        "checkout",
+        "courses"
+      ]
+    },
+    {
+      "id": "payhip",
+      "name": "Payhip",
+      "category": "Digital Products & Shops",
+      "description": "An all-in-one store for digital products, coaching, and memberships, with a free plan that includes the core selling tools and a percentage fee per sale.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free Forever plan is $0/mo with a 5% Payhip fee per transaction, plus PayPal or Stripe processing fees. Paid plans are available if you want to lower or remove the platform fee \u2014 check Payhip's pricing page for current Plus and Pro rates.",
+      "bestFor": "Digital-product sellers who want a simple store and EU VAT/sales-tax help without a monthly bill",
+      "officialUrl": "https://payhip.com/",
+      "affiliateKey": "payhip",
+      "featured": false,
+      "tags": [
+        "digital products",
+        "store",
+        "memberships"
+      ]
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "category": "Digital Products & Shops",
+      "description": "A full online store platform for branded shops, product catalogs, and checkout \u2014 a heavier option than a simple digital-download cart, but built to grow.",
+      "pricingTier": "Paid",
+      "pricingNote": "Basic starts at $29/mo when billed annually, or $39/mo billed monthly. Higher plans (Shopify, Advanced) cost more. Transaction fees may apply if you don't use Shopify Payments. Confirm current promo pricing on Shopify's pricing page.",
+      "bestFor": "Sellers who want a branded store, not just a checkout link, and may add physical products later",
+      "officialUrl": "https://www.shopify.com/",
+      "affiliateKey": "shopify",
+      "featured": false,
+      "tags": [
+        "ecommerce",
+        "store",
+        "checkout"
+      ]
+    },
+    {
+      "id": "stan-store",
+      "name": "Stan Store",
+      "category": "Digital Products & Shops",
+      "description": "A mobile-first storefront popular with TikTok and Instagram creators for selling digital products, subscriptions, and bookings from one page.",
+      "pricingTier": "Paid",
+      "pricingNote": "Creator is $29/mo, Creator Pro is $99/mo, and Creator Max is $299/mo. Stan does not charge a platform transaction fee; standard Stripe or PayPal processing fees still apply.",
+      "bestFor": "TikTok and Instagram creators who want a polished storefront without marketplace fees",
+      "officialUrl": "https://stan.store/",
+      "affiliateKey": "stanstore",
+      "featured": false,
+      "tags": [
+        "link in bio",
+        "creators",
+        "digital products"
+      ]
+    },
+    {
+      "id": "printful",
+      "name": "Printful",
+      "category": "Digital Products & Shops",
+      "description": "Print-on-demand fulfillment for shirts, journals, and other merch: you design it, Printful prints and ships each order so you don't hold inventory.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0/mo. You pay the product base price (blank item, print, and fulfillment) plus shipping and taxes when an order comes in. Optional Growth and paid add-ons are available \u2014 check Printful's pricing page.",
+      "bestFor": "Brands that want merch or physical products without buying inventory up front",
+      "officialUrl": "https://www.printful.com/",
+      "affiliateKey": "printful",
+      "featured": false,
+      "tags": [
+        "print on demand",
+        "merch",
+        "fulfillment"
+      ]
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "category": "AI & Automation",
+      "description": "No-code automation that connects the apps you already use \u2014 for example, a new form fill can create a CRM contact or send a follow-up email.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0 with 100 tasks/month and two-step Zaps. Professional starts at $19.99/mo billed annually ($29.99 monthly) with 750 tasks/month. Team and higher plans cost more as task volume grows.",
+      "bestFor": "Anyone stitching together forms, email, sheets, and a CRM without writing code",
+      "officialUrl": "https://zapier.com/",
+      "affiliateKey": "zapier",
+      "featured": false,
+      "tags": [
+        "automation",
+        "integrations",
+        "no-code"
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "AI & Automation",
+      "description": "A flexible workspace for docs, databases, client portals, and content calendars, with a useful free plan and paid upgrades for more collaborators and AI.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0. Plus is $10/seat/mo billed annually or $12 monthly. Business is $20/seat/mo billed annually or $24 monthly. Confirm current AI-credit details on Notion's pricing page.",
+      "bestFor": "Coaches and creators organizing content, SOPs, and client notes in one workspace",
+      "officialUrl": "https://www.notion.com/",
+      "affiliateKey": "notion",
+      "featured": false,
+      "tags": [
+        "docs",
+        "workspace",
+        "productivity"
+      ]
+    },
+    {
+      "id": "kit",
+      "name": "Kit (formerly ConvertKit)",
+      "category": "Content & Growth",
+      "description": "Creator-focused email marketing with forms, landing pages, and automations, plus a free plan that can take you surprisingly far before you pay.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0 for up to 10,000 subscribers, with unlimited forms, landing pages, and broadcasts. Creator paid plans start at $39/mo or $390/year (shown as $33/mo) and add visual automations and sequences; prices scale with subscriber count.",
+      "bestFor": "Creators who want email marketing built for selling digital products and coaching",
+      "officialUrl": "https://kit.com/",
+      "affiliateKey": "kit",
+      "featured": false,
+      "tags": [
+        "email",
+        "creators",
+        "automations"
+      ]
+    },
+    {
+      "id": "substack",
+      "name": "Substack",
+      "category": "Content & Growth",
+      "description": "A writing platform that lets you publish a newsletter and, when you're ready, offer paid subscriptions without paying a monthly hosting fee.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free to start \u2014 no monthly platform fee. If you turn on paid subscriptions, Substack takes 10% of each payment, plus Stripe processing fees. You keep the rest.",
+      "bestFor": "Writers who want to publish first and add paid subscriptions later, with no monthly bill",
+      "officialUrl": "https://substack.com/",
+      "affiliateKey": "substack",
+      "featured": false,
+      "tags": [
+        "newsletter",
+        "writing",
+        "subscriptions"
+      ]
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "category": "Content & Growth",
+      "description": "A popular free video editor for short-form content, with captions, templates, and a Pro upgrade for premium assets and extra AI tools.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free plan is $0 and covers core editing and many templates. CapCut Pro is listed at $19.99/mo on CapCut's pricing page; yearly plans and checkout prices can vary by platform and region, so confirm on capcut.com/pricing.",
+      "bestFor": "Creators editing TikTok, Reels, or YouTube Shorts on a phone or laptop",
+      "officialUrl": "https://www.capcut.com/",
+      "affiliateKey": "capcut",
+      "featured": false,
+      "tags": [
+        "video",
+        "TikTok",
+        "short form"
+      ]
+    },
+    {
+      "id": "google-analytics",
+      "name": "Google Analytics",
+      "category": "Content & Growth",
+      "description": "The standard free analytics tool for seeing which pages people visit, where they came from, and which content actually gets used on your site.",
+      "pricingTier": "Free",
+      "pricingNote": "Google Analytics 4 is free for standard sites. Google Analytics 360 is a separate paid enterprise product most small sites will never need.",
+      "bestFor": "Anyone with a website who wants basic traffic and page-performance data",
+      "officialUrl": "https://analytics.google.com/analytics/web/",
+      "affiliateKey": "",
+      "featured": false,
+      "tags": [
+        "analytics",
+        "website",
+        "free"
+      ]
+    },
+    {
+      "id": "pinterest-business",
+      "name": "Pinterest Business",
+      "category": "Content & Growth",
+      "description": "A free business account and pin analytics so evergreen how-to and product graphics can keep sending search traffic to your shop or blog months later.",
+      "pricingTier": "Free",
+      "pricingNote": "A Pinterest Business account is free. Optional paid ads are separate and only apply if you choose to run them.",
+      "bestFor": "Digital-product and blog owners who want long-lived search traffic from pins",
+      "officialUrl": "https://business.pinterest.com/",
+      "affiliateKey": "",
+      "featured": false,
+      "tags": [
+        "Pinterest",
+        "traffic",
+        "free"
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "category": "Money & Cashflow",
+      "description": "The standard online payment platform for invoices, checkout links, and subscriptions, with no monthly fee \u2014 you pay when you get paid.",
+      "pricingTier": "Freemium",
+      "pricingNote": "No monthly or setup fee for standard payments. U.S. domestic online card payments are typically 2.9% + $0.30 per successful charge. Additional products (Billing, Connect, Radar) have their own rates \u2014 see stripe.com/pricing.",
+      "bestFor": "Coaches and product sellers who need professional cards, invoices, or subscriptions",
+      "officialUrl": "https://stripe.com/",
+      "affiliateKey": "stripe",
+      "featured": false,
+      "tags": [
+        "payments",
+        "invoices",
+        "subscriptions"
+      ]
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "category": "Money & Cashflow",
+      "description": "Free invoicing, estimates, and bookkeeping built for solopreneurs, with optional online payments and a paid Pro plan if you want receipt scanning perks.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Starter is free for unlimited invoices, estimates, bills, and bookkeeping. Online card payments on Starter are typically 2.9% + $0.60 (Visa/Mastercard/Discover) or 3.4% + $0.60 (Amex); bank payments are 1% ($1 minimum). Pro is $19/mo or $190/year and waives card fees on the first 10 transactions each month.",
+      "bestFor": "Side hustles that need invoices and simple books without a monthly accounting bill",
+      "officialUrl": "https://www.waveapps.com/",
+      "affiliateKey": "wave",
+      "featured": false,
+      "tags": [
+        "invoicing",
+        "bookkeeping",
+        "accounting"
+      ]
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "category": "Money & Cashflow",
+      "description": "A familiar way to get paid by clients and customers, including checkout buttons, invoices, and a balance you can transfer to your bank.",
+      "pricingTier": "Freemium",
+      "pricingNote": "Free to open a personal or business account. PayPal charges per-transaction processing fees when you receive payments; rates vary by product and country, so check PayPal's official fee schedule before you rely on a specific number.",
+      "bestFor": "Sellers whose customers already expect a PayPal option at checkout",
+      "officialUrl": "https://www.paypal.com/",
+      "affiliateKey": "paypal",
+      "featured": false,
+      "tags": [
+        "payments",
+        "invoices",
+        "checkout"
+      ]
+    }
+  ]
+}

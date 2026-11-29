@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://donneshia42.github.io/side-hustle-directory/sitemap.xml
