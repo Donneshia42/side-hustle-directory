@@ -26,10 +26,10 @@ window.SITE_CONFIG = {
 
   links: {
     /* Recurring / high-payout partners — replace after you are approved */
-    gohighlevel: "https://YOUR-GOHIGHLEVEL-AFFILIATE-LINK",
+    gohighlevel: "https://www.gohighlevel.com/?fp_ref=donneshia-legacy-ai-40",
     gohighlevelFallback: "https://www.gohighlevel.com/",
 
-    skool: "https://YOUR-SKOOL-AFFILIATE-LINK",
+    skool: "https://www.skool.com/signup?ref=6a49e239dd9d4be4a18fc1ce07e8363b",
     skoolFallback: "https://www.skool.com/",
 
     beehiiv: "https://YOUR-BEEHIIV-AFFILIATE-LINK",
