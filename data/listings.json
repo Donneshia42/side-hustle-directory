@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "pricingReviewed": "November 2026",
   "categories": [
     "Business & LLC Setup",
@@ -489,6 +489,44 @@
         "payments",
         "invoices",
         "checkout"
+      ]
+    },
+    {
+      "id": "podia",
+      "name": "Podia",
+      "category": "Digital Products & Shops",
+      "description": "All-in-one creator storefront for online courses, digital downloads, coaching, community, events, a website, and built-in email marketing.",
+      "pricingTier": "Paid",
+      "pricingNote": "Mover is $49/mo ($42/mo billed yearly) with a 5% Podia transaction fee and 100 email subscribers. Shaker is $99/mo ($84/mo yearly) with no Podia fees, affiliate marketing, and 500 subscribers. Earthquaker is $179/mo ($150/mo yearly). Stripe or PayPal processing fees apply separately. 14-day free trial, no credit card.",
+      "bestFor": "Coaches and creators who want courses, coaching, and a community under one checkout",
+      "officialUrl": "https://www.podia.com/",
+      "affiliateKey": "podia",
+      "featured": false,
+      "tags": [
+        "courses",
+        "coaching",
+        "community",
+        "digital downloads",
+        "email"
+      ]
+    },
+    {
+      "id": "honeybook",
+      "name": "HoneyBook",
+      "category": "Coaching & Community",
+      "description": "Client management for coaches, consultants, and freelancers: proposals, contracts, invoices, online payments, a client portal, and scheduling in one place.",
+      "pricingTier": "Paid",
+      "pricingNote": "Starter is $36/mo ($29/mo billed yearly). Essentials is $59/mo ($49/mo yearly) and adds the scheduler, automations, and QuickBooks Online sync. Premium is $129/mo ($109/mo yearly). Card processing starts at 2.7% + 10\u00a2; ACH bank transfers are 1.5%. 30-day free trial and a 60-day money-back guarantee. Promotional discounts change often.",
+      "bestFor": "Service providers who want proposals, contracts, and invoices to get signed and paid fast",
+      "officialUrl": "https://www.honeybook.com/",
+      "affiliateKey": "honeybook",
+      "featured": false,
+      "tags": [
+        "clients",
+        "contracts",
+        "invoices",
+        "proposals",
+        "scheduling"
       ]
     }
   ]

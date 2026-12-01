@@ -98,6 +98,12 @@ window.SITE_CONFIG = {
     paypal: "https://YOUR-PAYPAL-AFFILIATE-LINK",
     paypalFallback: "https://www.paypal.com/",
 
+    podia: "https://YOUR-PODIA-AFFILIATE-LINK",
+    podiaFallback: "https://www.podia.com/",
+
+    honeybook: "https://YOUR-HONEYBOOK-REFERRAL-LINK",
+    honeybookFallback: "https://www.honeybook.com/",
+
     /* Official-only (never an affiliate) */
     irsEin: "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
 
